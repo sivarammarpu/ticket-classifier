@@ -1,0 +1,14 @@
+[theme]
+base = "light"
+primaryColor = "#14120F"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F2EF"
+textColor = "#14120F"
+baseRadius = "0.9rem"
+font = "Hanken Grotesk:https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800;900&display=swap, sans-serif"
+
+[server]
+maxUploadSize = 5
+
+[client]
+toolbarMode = "minimal"

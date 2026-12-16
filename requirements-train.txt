@@ -1,0 +1,6 @@
+-r requirements.txt
+torch>=2.6
+scikit-learn>=1.5
+pyarrow>=17
+onnx>=1.17
+onnxscript>=0.5
